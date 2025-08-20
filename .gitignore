@@ -1,0 +1,48 @@
+# 빌드 출력물
+bin
+obj
+[Bb]uild
+[Ll]og
+[Ll]ogs
+
+# Rider  JetBrains
+.idea
+.sln.iml
+.DotSettings.user
+
+# 사용자별 설정 파일
+.user
+.suo
+.userosscache
+.sln.docstates
+
+# 테스트 결과
+[Tt]est[Rr]esult
+.coverage
+.coveragexml
+
+# NuGet  패키지
+.nupkg
+.snupkg
+.nuspec
+packages
+project.lock.json
+project.fragment.lock.json
+artifacts
+
+# 환경 파일
+.local.json
+appsettings.Development.json
+appsettings..local.json
+
+# 임시 파일
+.tmp
+.temp
+.log
+
+# OS 자동 생성
+.DS_Store
+Thumbs.db
+
+# Publish 출력물
+publish
